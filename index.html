@@ -9,7 +9,6 @@
     :root {
       --bg: #ffffff;
       --bg-warm: #f8fafc;
-      --bg-cream: #fffbeb;
       --ink: #0f172a;
       --body: #334155;
       --muted: #64748b;
@@ -20,7 +19,6 @@
       --green: #16a34a;
       --green-dark: #15803d;
       --green-soft: #f0fdf4;
-      --amber: #d97706;
       --radius: 16px;
       --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
       --shadow-md: 0 12px 30px -6px rgba(15, 23, 42, 0.08);
@@ -160,7 +158,7 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 40px;
       align-items: center;
     }
@@ -225,18 +223,19 @@
       color: var(--ink);
     }
 
-    /* Hero Illustration Card */
+    /* Hero Photo Card */
     .hero-visual {
       background: #ffffff;
       border: 1px solid var(--line);
       border-radius: 20px;
-      padding: 20px;
+      padding: 12px;
       box-shadow: var(--shadow-md);
     }
 
-    .hero-visual svg {
+    .hero-visual img {
       width: 100%;
-      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
       display: block;
       border-radius: 12px;
     }
@@ -285,7 +284,7 @@
       padding: 22px;
       box-shadow: var(--shadow-sm);
     }
-git 
+
     .compare-label {
       font-size: 0.8rem;
       font-weight: 700;
@@ -315,7 +314,7 @@ git
       font-weight: 600;
     }
 
-    /* Service Cards with Illustrated Banners */
+    /* Service Cards with Photos */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(305px, 1fr));
@@ -343,9 +342,10 @@ git
       border: 2px solid var(--blue);
     }
 
-    .card-art {
+    .card-photo {
       width: 100%;
-      height: 165px;
+      height: 190px;
+      object-fit: cover;
       display: block;
       border-bottom: 1px solid var(--line);
     }
@@ -669,53 +669,8 @@ git
           </div>
         </div>
 
-        <!-- Friendly Illustrated Business Scene -->
         <div class="hero-visual">
-          <svg viewBox="0 0 460 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Clean business website and official email illustration">
-            <defs>
-              <linearGradient id="skyBg" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#eff6ff"/>
-                <stop offset="100%" stop-color="#f0fdf4"/>
-              </linearGradient>
-            </defs>
-            <rect width="460" height="320" rx="14" fill="url(#skyBg)"/>
-            <!-- Decorative soft circles -->
-            <circle cx="400" cy="55" r="48" fill="#dbeafe" opacity="0.65"/>
-            <circle cx="55" cy="275" r="42" fill="#dcfce7" opacity="0.75"/>
-
-            <!-- Browser Window Card -->
-            <rect x="36" y="34" width="320" height="190" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
-            <rect x="36" y="34" width="320" height="36" rx="14" fill="#f1f5f9"/>
-            <circle cx="56" cy="52" r="5" fill="#f87171"/>
-            <circle cx="72" cy="52" r="5" fill="#fbbf24"/>
-            <circle cx="88" cy="52" r="5" fill="#4ade80"/>
-            <!-- Address Bar with Green Padlock -->
-            <rect x="108" y="42" width="226" height="20" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
-            <rect x="118" y="48" width="8" height="8" rx="2" fill="#16a34a"/>
-            <text x="132" y="56" font-family="sans-serif" font-size="11" font-weight="700" fill="#15803d">https://yourcompany.in</text>
-
-            <!-- Website Content Preview inside Browser -->
-            <rect x="58" y="88" width="140" height="14" rx="7" fill="#1e293b"/>
-            <rect x="58" y="110" width="210" height="10" rx="5" fill="#94a3b8"/>
-            <rect x="58" y="128" width="180" height="10" rx="5" fill="#cbd5e1"/>
-            <rect x="58" y="152" width="110" height="32" rx="8" fill="#2563eb"/>
-            <text x="82" y="172" font-family="sans-serif" font-size="11" font-weight="700" fill="#ffffff">Trusted Site</text>
-
-            <!-- Shield Icon inside Browser -->
-            <circle cx="292" cy="144" r="34" fill="#dcfce7"/>
-            <path d="M292 122 L310 130 V146 C310 158 292 167 292 167 C292 167 274 158 274 146 V130 Z" fill="#16a34a"/>
-            <path d="M285 145 L290 150 L300 139" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-
-            <!-- Floating Official Email Card -->
-            <rect x="148" y="196" width="276" height="92" rx="14" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
-            <circle cx="186" cy="242" r="22" fill="#dbeafe"/>
-            <rect x="174" y="233" width="24" height="18" rx="3" fill="#2563eb"/>
-            <path d="M174 235 L186 244 L198 235" stroke="#ffffff" stroke-width="2" fill="none"/>
-            <text x="220" y="232" font-family="sans-serif" font-size="11" font-weight="700" fill="#64748b">OFFICIAL BUSINESS EMAIL</text>
-            <text x="220" y="251" font-family="sans-serif" font-size="13.5" font-weight="800" fill="#0f172a">info@yourcompany.com</text>
-            <rect x="220" y="260" width="128" height="18" rx="9" fill="#dcfce7"/>
-            <text x="230" y="272" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#15803d">✓ Lands Straight in Inbox</text>
-          </svg>
+          <img src="hero.png" alt="Sunlit small office desk with secure business email and Wi-Fi router">
         </div>
       </div>
     </section>
@@ -762,19 +717,7 @@ git
           <!-- Service 1 -->
           <div class="service-card popular">
             <div>
-              <!-- Illustrated Email Picture -->
-              <svg class="card-art" viewBox="0 0 360 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Official Business Email Setup">
-                <rect width="360" height="165" fill="#eff6ff"/>
-                <circle cx="310" cy="30" r="45" fill="#dbeafe"/>
-                <rect x="65" y="32" width="230" height="104" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
-                <rect x="85" y="52" width="54" height="40" rx="8" fill="#2563eb"/>
-                <path d="M87 55 L112 74 L137 55" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
-                <text x="152" y="68" font-family="sans-serif" font-size="13" font-weight="800" fill="#0f172a">name@company.com</text>
-                <text x="152" y="86" font-family="sans-serif" font-size="11" fill="#64748b">Zoho / Google Workspace</text>
-                <rect x="85" y="104" width="190" height="18" rx="9" fill="#dcfce7"/>
-                <text x="115" y="116" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#15803d">✓ Verified Anti-Spam Setup</text>
-              </svg>
-
+              <img src="email-setup.png" alt="Business email inbox synced across laptop and phone" class="card-photo" loading="lazy">
               <div class="card-body">
                 <div>
                   <span class="tag-popular">Most Popular for Offices</span>
@@ -799,23 +742,7 @@ git
           <!-- Service 2 -->
           <div class="service-card">
             <div>
-              <!-- Illustrated SSL Security Picture -->
-              <svg class="card-art" viewBox="0 0 360 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Website SSL Security Fix">
-                <rect width="360" height="165" fill="#f0fdf4"/>
-                <circle cx="55" cy="140" r="50" fill="#dcfce7"/>
-                <rect x="65" y="30" width="230" height="106" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/>
-                <rect x="65" y="30" width="230" height="28" rx="14" fill="#f8fafc"/>
-                <circle cx="83" cy="44" r="4" fill="#cbd5e1"/>
-                <circle cx="96" cy="44" r="4" fill="#cbd5e1"/>
-                <rect x="112" y="37" width="165" height="15" rx="7" fill="#dcfce7"/>
-                <text x="125" y="48" font-family="sans-serif" font-size="10" font-weight="700" fill="#15803d">🔒 Secure • https://yoursite.com</text>
-                <!-- Golden Padlock -->
-                <rect x="164" y="84" width="32" height="26" rx="6" fill="#f59e0b"/>
-                <path d="M171 84 V76 C171 70 189 70 189 76 V84" stroke="#d97706" stroke-width="3.5" fill="none"/>
-                <circle cx="180" cy="96" r="3" fill="#ffffff"/>
-                <text x="126" y="125" font-family="sans-serif" font-size="11" font-weight="700" fill="#0f172a">Green Padlock Restored</text>
-              </svg>
-
+              <img src="ssl-security.png" alt="Laptop browser showing HTTPS green padlock and SSL security shield" class="card-photo" loading="lazy">
               <div class="card-body">
                 <div>
                   <h3>Website "Not Secure" &amp; SSL Fix</h3>
@@ -839,23 +766,7 @@ git
           <!-- Service 3 -->
           <div class="service-card">
             <div>
-              <!-- Illustrated Office Wi-Fi & PC Care Picture -->
-              <svg class="card-art" viewBox="0 0 360 165" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Small Office Wi-Fi and Computer Support">
-                <rect width="360" height="165" fill="#fffbeb"/>
-                <circle cx="305" cy="135" r="48" fill="#fef3c7"/>
-                <rect x="65" y="32" width="230" height="104" rx="14" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
-                <!-- Wi-Fi Waves -->
-                <path d="M158 68 C170 56 190 56 202 68" stroke="#2563eb" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-                <path d="M166 78 C174 70 186 70 194 78" stroke="#2563eb" stroke-width="3.5" fill="none" stroke-linecap="round"/>
-                <circle cx="180" cy="87" r="4" fill="#16a34a"/>
-                <!-- Router Box -->
-                <rect x="135" y="96" width="90" height="22" rx="6" fill="#1e293b"/>
-                <circle cx="150" cy="107" r="3" fill="#4ade80"/>
-                <circle cx="162" cy="107" r="3" fill="#4ade80"/>
-                <circle cx="174" cy="107" r="3" fill="#60a5fa"/>
-                <text x="116" y="130" font-family="sans-serif" font-size="10.5" font-weight="700" fill="#475569">3–15 PCs • Wi-Fi, Printers &amp; Speed</text>
-              </svg>
-
+              <img src="office-wifi.png" alt="Modern office desk with Wi-Fi router, printer, and dual monitors" class="card-photo" loading="lazy">
               <div class="card-body">
                 <div>
                   <h3>Office Wi-Fi, Router &amp; PC Support</h3>
@@ -883,7 +794,7 @@ git
     <section class="bg-soft">
       <div class="container">
         <div class="trust-box">
-          <!-- Tip: To use your own photo later, put vishnu.jpg in the same folder and replace the SVG below with:
+          <!-- Optional: Save your own portrait photo as vishnu.jpg in this folder and replace the SVG below with:
                <img src="vishnu.jpg" alt="Vishnu Rajan" style="width:100%;height:100%;object-fit:cover;"> -->
           <div class="avatar-frame">
             <svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
