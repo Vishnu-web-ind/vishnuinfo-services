@@ -3,37 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vishnu Rajan | Business Email, Website Security &amp; Office IT Support in Trivandrum</title>
-  <meta name="description" content="Simple, reliable business email setup, website SSL security fixes, and small-office Wi-Fi &amp; computer support in Thiruvananthapuram. Evening &amp; weekend service with pay-after-delivery.">
+  <title>Veyra Web &amp; IT Solutions | Websites, Business Email &amp; Office IT in Trivandrum</title>
+  <meta name="description" content="Affordable business websites with fast cloud hosting, official company email setup, website SSL security fixes, and small-office Wi-Fi &amp; PC support in Thiruvananthapuram.">
   <style>
     :root {
       --bg: #ffffff;
-      --bg-warm: #f8fafc;
-      --ink: #0f172a;
-      --body: #334155;
-      --muted: #64748b;
-      --line: #e2e8f0;
-      --blue: #2563eb;
-      --blue-soft: #eff6ff;
-      --blue-dark: #1d4ed8;
+      --bg-warm: #fffaf5;
+      --bg-card-tint: #fff7ed;
+      --ink: #18181b;
+      --body: #3f3f46;
+      --muted: #71717a;
+      --line: #e4e4e7;
+      --line-warm: #fed7aa;
+      --orange: #f38020;
+      --orange-dark: #d9650b;
+      --amber: #f59e0b;
+      --orange-soft: #fff7ed;
       --green: #16a34a;
       --green-dark: #15803d;
       --green-soft: #f0fdf4;
       --radius: 16px;
-      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 12px 30px -6px rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 2px 10px rgba(24, 24, 27, 0.04);
+      --shadow-md: 0 14px 32px -8px rgba(243, 128, 32, 0.14);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--body);
@@ -42,614 +37,223 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .container {
-      width: 100%;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
     /* Navigation */
     header {
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 1px solid var(--line);
       position: sticky;
       top: 0;
       z-index: 50;
     }
-
-    .nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      height: 68px;
-    }
-
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 68px; }
     .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--ink);
-      font-weight: 800;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
+      display: flex; align-items: center; gap: 10px; text-decoration: none;
+      color: var(--ink); font-weight: 800; font-size: 1.08rem; letter-spacing: -0.02em;
     }
-
     .logo-badge {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #2563eb, #3b82f6);
-      color: #ffffff;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1rem;
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #f38020 0%, #f59e0b 100%);
+      color: #ffffff; display: inline-flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 1.05rem;
+      box-shadow: 0 4px 10px rgba(243, 128, 32, 0.28);
     }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--body);
-      font-weight: 500;
-      font-size: 0.95rem;
-    }
-
-    .nav-links a:hover {
-      color: var(--blue);
-    }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
+    .nav-links a { text-decoration: none; color: var(--body); font-weight: 500; font-size: 0.94rem; }
+    .nav-links a:hover { color: var(--orange-dark); }
 
     /* Buttons */
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.96rem;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      transition: all 0.18s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      text-decoration: none; border: none; cursor: pointer; transition: all 0.18s ease;
     }
-
-    .btn-sm {
-      padding: 9px 18px;
-      font-size: 0.88rem;
-    }
-
+    .btn-sm { padding: 9px 16px; font-size: 0.88rem; }
     .btn-wa {
-      background: var(--green);
-      color: #ffffff !important;
+      background: var(--green); color: #ffffff !important;
       box-shadow: 0 4px 12px rgba(22, 163, 74, 0.22);
     }
-
-    .btn-wa:hover {
-      background: var(--green-dark);
-      transform: translateY(-1px);
+    .btn-wa:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .btn-orange {
+      background: linear-gradient(135deg, #f38020 0%, #ea580c 100%);
+      color: #ffffff !important;
+      box-shadow: 0 4px 14px rgba(243, 128, 32, 0.26);
     }
-
-    .btn-light {
-      background: #ffffff;
-      color: var(--ink);
-      border: 1px solid var(--line);
-    }
-
-    .btn-light:hover {
-      background: var(--bg-warm);
-    }
+    .btn-orange:hover { transform: translateY(-1px); filter: brightness(1.04); }
+    .btn-light { background: #ffffff; color: var(--ink); border: 1px solid var(--line); }
+    .btn-light:hover { background: var(--bg-warm); border-color: var(--line-warm); }
 
     /* Hero */
     .hero {
       padding: 54px 0 68px;
-      background: radial-gradient(circle at top right, #eff6ff 0%, #ffffff 55%);
+      background: radial-gradient(circle at top right, #fff7ed 0%, #fffbeb 32%, #ffffff 70%);
       border-bottom: 1px solid var(--line);
     }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 40px;
-      align-items: center;
-    }
-
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; }
     .location-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--blue-soft);
-      color: var(--blue-dark);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 18px;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--orange-soft); color: #9a3412; border: 1px solid var(--line-warm);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; margin-bottom: 18px;
     }
-
-    .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--green);
-    }
-
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
     .hero h1 {
-      font-size: clamp(2rem, 3.8vw, 2.85rem);
-      line-height: 1.16;
-      color: var(--ink);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 18px;
+      font-size: clamp(1.95rem, 3.6vw, 2.75rem); line-height: 1.16;
+      color: var(--ink); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 18px;
     }
+    .hero h1 span { color: var(--orange-dark); }
+    .hero p { font-size: 1.05rem; color: var(--body); margin-bottom: 26px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .hero-guarantees { display: flex; flex-wrap: wrap; gap: 10px 20px; font-size: 0.88rem; color: var(--muted); }
+    .hero-guarantees strong { color: var(--ink); }
 
-    .hero p {
-      font-size: 1.08rem;
-      color: var(--body);
-      margin-bottom: 28px;
-    }
-
-    .hero-btns {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 26px;
-    }
-
-    .hero-guarantees {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 22px;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .hero-guarantees span {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .hero-guarantees strong {
-      color: var(--ink);
-    }
-
-    /* Hero Photo Card */
     .hero-visual {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 12px;
-      box-shadow: var(--shadow-md);
+      background: #ffffff; border: 1px solid var(--line-warm); border-radius: 20px;
+      padding: 12px; box-shadow: var(--shadow-md);
     }
-
-    .hero-visual img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      display: block;
-      border-radius: 12px;
-    }
+    .hero-visual img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; border-radius: 12px; }
 
     /* Sections */
-    section {
-      padding: 68px 0;
-    }
-
-    .bg-soft {
-      background: var(--bg-warm);
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-head {
-      text-align: center;
-      max-width: 650px;
-      margin: 0 auto 44px;
-    }
-
+    section { padding: 66px 0; }
+    .bg-soft { background: var(--bg-warm); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-head { text-align: center; max-width: 660px; margin: 0 auto 42px; }
     .section-head h2 {
-      font-size: clamp(1.6rem, 3vw, 2.15rem);
-      color: var(--ink);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
+      font-size: clamp(1.55rem, 3vw, 2.1rem); color: var(--ink);
+      font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px;
     }
+    .section-head p { color: var(--muted); font-size: 1rem; }
 
-    .section-head p {
-      color: var(--muted);
-      font-size: 1.02rem;
-    }
-
-    /* Before & After Strip */
-    .compare-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
+    /* Before & After */
+    .compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
     .compare-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow-sm);
+      background: #ffffff; border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; box-shadow: var(--shadow-sm);
     }
-
     .compare-label {
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      margin-bottom: 12px;
+      font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--orange-dark); margin-bottom: 12px;
     }
-
     .before-box {
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #991b1b;
-      padding: 10px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      margin-bottom: 10px;
+      background: #fef2f2; border: 1px solid #fecaca; color: #991b1b;
+      padding: 10px 14px; border-radius: 10px; font-size: 0.89rem; margin-bottom: 10px;
     }
-
     .after-box {
-      background: var(--green-soft);
-      border: 1px solid #bbf7d0;
-      color: #166534;
-      padding: 10px 14px;
-      border-radius: 10px;
-      font-size: 0.9rem;
-      font-weight: 600;
+      background: var(--green-soft); border: 1px solid #bbf7d0; color: #166534;
+      padding: 10px 14px; border-radius: 10px; font-size: 0.89rem; font-weight: 600;
     }
 
-    /* Service Cards with Photos */
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(305px, 1fr));
-      gap: 26px;
-    }
-
+    /* Services Grid */
+    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .service-card {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      background: #ffffff; border: 1px solid var(--line); border-radius: 18px;
+      overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: var(--shadow-sm); transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .service-card:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .service-card.popular {
-      border: 2px solid var(--blue);
-    }
-
-    .card-photo {
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-      display: block;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .card-body {
-      padding: 24px;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
+    .service-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .service-card.popular { border: 2px solid var(--orange); }
+    .card-photo { width: 100%; height: 195px; object-fit: cover; display: block; border-bottom: 1px solid var(--line); }
+    .card-body { padding: 24px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
     .tag-popular {
-      display: inline-block;
-      background: var(--blue-soft);
-      color: var(--blue-dark);
-      font-size: 0.76rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 10px;
+      display: inline-block; background: var(--orange-soft); color: #9a3412; border: 1px solid var(--line-warm);
+      font-size: 0.76rem; font-weight: 700; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px;
     }
-
-    .service-card h3 {
-      font-size: 1.24rem;
-      color: var(--ink);
-      margin-bottom: 6px;
-      line-height: 1.3;
-    }
-
-    .service-desc {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-
+    .service-card h3 { font-size: 1.24rem; color: var(--ink); margin-bottom: 6px; line-height: 1.3; }
+    .service-desc { font-size: 0.92rem; color: var(--muted); margin-bottom: 16px; }
     .price-row {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      padding: 12px 14px;
-      background: var(--bg-warm);
-      border-radius: 10px;
-      margin-bottom: 18px;
+      display: flex; align-items: baseline; gap: 8px; padding: 12px 14px;
+      background: var(--bg-warm); border: 1px solid #ffedd5; border-radius: 10px; margin-bottom: 18px;
     }
+    .price-amount { font-size: 1.8rem; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+    .price-term { font-size: 0.88rem; color: var(--muted); font-weight: 500; }
+    .checklist { list-style: none; margin-bottom: 22px; }
+    .checklist li { position: relative; padding-left: 24px; margin-bottom: 10px; font-size: 0.92rem; color: var(--body); }
+    .checklist li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--orange-dark); font-weight: 800; }
+    .service-card .btn { width: 100%; }
 
-    .price-amount {
-      font-size: 1.85rem;
-      font-weight: 800;
-      color: var(--ink);
-      letter-spacing: -0.02em;
-    }
-
-    .price-term {
-      font-size: 0.88rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .checklist {
-      list-style: none;
-      margin-bottom: 22px;
-    }
-
-    .checklist li {
-      position: relative;
-      padding-left: 24px;
-      margin-bottom: 10px;
-      font-size: 0.92rem;
-      color: var(--body);
-    }
-
-    .checklist li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      top: 0;
-      color: var(--green);
-      font-weight: 800;
-    }
-
-    .service-card .btn {
-      width: 100%;
-    }
-
-    /* Trust / About Card */
+    /* Trust Box */
     .trust-box {
-      background: #ffffff;
-      border: 1px solid var(--line);
-      border-radius: 20px;
-      padding: 36px;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 28px;
-      align-items: center;
-      box-shadow: var(--shadow-sm);
+      background: #ffffff; border: 1px solid var(--line); border-radius: 20px;
+      padding: 36px; display: grid; grid-template-columns: auto 1fr; gap: 28px;
+      align-items: center; box-shadow: var(--shadow-sm);
     }
-
     .avatar-frame {
-      width: 112px;
-      height: 112px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, #dbeafe, #eff6ff);
-      border: 3px solid #ffffff;
-      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.15);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      flex-shrink: 0;
+      width: 112px; height: 112px; border-radius: 50%;
+      background: linear-gradient(135deg, #ffedd5, #fff7ed); border: 3px solid #ffffff;
+      box-shadow: 0 6px 18px rgba(243, 128, 32, 0.2);
+      display: flex; align-items: center; justify-content: center; overflow: hidden; flex-shrink: 0;
     }
-
-    .trust-box h3 {
-      font-size: 1.35rem;
-      color: var(--ink);
-      margin-bottom: 8px;
-    }
-
-    .trust-box p {
-      font-size: 0.97rem;
-      color: var(--body);
-      margin-bottom: 14px;
-    }
-
-    .badges-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
+    .trust-box h3 { font-size: 1.35rem; color: var(--ink); margin-bottom: 8px; }
+    .trust-box p { font-size: 0.97rem; color: var(--body); margin-bottom: 14px; }
+    .badges-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .mini-badge {
-      background: var(--bg-warm);
-      border: 1px solid var(--line);
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--ink);
+      background: var(--bg-warm); border: 1px solid var(--line-warm); padding: 6px 12px;
+      border-radius: 8px; font-size: 0.84rem; font-weight: 600; color: var(--ink);
     }
 
-    /* Quick Message Builder */
+    /* Message Builder */
     .message-card {
-      background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
-      border: 1px solid #bfdbfe;
-      border-radius: 20px;
-      padding: 38px 32px;
-      max-width: 760px;
-      margin: 0 auto;
-      text-align: center;
+      background: linear-gradient(135deg, #fff7ed 0%, #fffbeb 55%, #f0fdf4 100%);
+      border: 1px solid var(--line-warm); border-radius: 20px; padding: 38px 32px;
+      max-width: 760px; margin: 0 auto; text-align: center;
     }
-
-    .message-card h2 {
-      font-size: 1.65rem;
-      color: var(--ink);
-      margin-bottom: 8px;
+    .message-card h2 { font-size: 1.65rem; color: var(--ink); margin-bottom: 8px; }
+    .message-card p { color: var(--body); margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; text-align: left; }
+    .form-group label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+    .form-group select, .form-group input {
+      width: 100%; padding: 12px 14px; border-radius: 10px;
+      border: 1px solid #d4d4d8; background: #ffffff; font-size: 0.95rem; color: var(--ink);
     }
-
-    .message-card p {
-      color: var(--body);
-      margin-bottom: 24px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 16px;
-      text-align: left;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--ink);
-      margin-bottom: 6px;
-    }
-
-    .form-group select,
-    .form-group input {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      font-size: 0.95rem;
-      color: var(--ink);
-    }
-
-    .email-strip {
-      margin-top: 20px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(148, 163, 184, 0.3);
-      font-size: 0.9rem;
-      color: var(--body);
-    }
-
-    .email-strip a {
-      color: var(--blue-dark);
-      font-weight: 600;
-      text-decoration: none;
-    }
-
-    .email-strip a:hover {
-      text-decoration: underline;
-    }
+    .email-strip { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(161, 161, 170, 0.3); font-size: 0.9rem; }
+    .email-strip a { color: var(--orange-dark); font-weight: 600; text-decoration: none; }
 
     /* Footer */
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 32px 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
+    footer { background: #18181b; color: #a1a1aa; padding: 34px 0; font-size: 0.88rem; }
+    footer strong { color: #ffffff; }
+    .footer-flex { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 18px; }
+    footer a { color: #fb923c; text-decoration: none; font-weight: 500; }
+    footer a:hover { text-decoration: underline; }
 
-    .footer-flex {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 18px;
-    }
-
-    footer a {
-      color: var(--blue-dark);
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    /* Floating WhatsApp */
     .wa-float {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      background: var(--green);
-      color: #ffffff;
-      padding: 13px 20px;
-      border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      box-shadow: 0 10px 24px rgba(22, 163, 74, 0.35);
-      z-index: 100;
+      position: fixed; bottom: 20px; right: 20px; background: var(--green); color: #ffffff;
+      padding: 13px 20px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
+      text-decoration: none; box-shadow: 0 10px 24px rgba(22, 163, 74, 0.35); z-index: 100;
     }
-
-    .wa-float:hover {
-      background: var(--green-dark);
-    }
+    .wa-float:hover { background: var(--green-dark); }
 
     @media (max-width: 820px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-      .trust-box {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-      .avatar-frame {
-        margin: 0 auto;
-      }
-      .badges-row {
-        justify-content: center;
-      }
+      .hero-grid, .services-grid { grid-template-columns: 1fr; }
+      .trust-box { grid-template-columns: 1fr; text-align: center; }
+      .avatar-frame { margin: 0 auto; }
+      .badges-row { justify-content: center; }
     }
-
     @media (max-width: 600px) {
-      .nav-links a.hide-sm {
-        display: none;
-      }
-      .form-row {
-        grid-template-columns: 1fr;
-      }
-      .message-card {
-        padding: 28px 20px;
-      }
+      .nav-links a.hide-sm { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+      .message-card { padding: 28px 20px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
   <header>
     <div class="container nav">
       <a href="#" class="logo">
         <span class="logo-badge">V</span>
-        <span>Vishnu Rajan IT Care</span>
+        <span>Veyra Web &amp; IT Solutions</span>
       </a>
       <nav class="nav-links">
         <a href="#why-upgrade" class="hide-sm">Why It Matters</a>
         <a href="#services" class="hide-sm">Services &amp; Pricing</a>
         <a href="#contact" class="hide-sm">Contact</a>
-        <a href="#" data-wa="Hi Vishnu, I need help with IT setup for my business." class="btn btn-sm btn-wa wa-link">WhatsApp Now</a>
+        <a href="#" data-wa="Hi Vishnu, I visited vishnuinfo.xyz and need help with a website or IT setup." class="btn btn-sm btn-wa wa-link">WhatsApp Now</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
@@ -657,70 +261,92 @@
             <span class="dot"></span>
             Thiruvananthapuram Local Support • Evenings &amp; Weekends
           </div>
-          <h1>Make Your Business Look Trusted Online &amp; Run Smoothly Every Day</h1>
-          <p>Upgrade from <strong>@gmail.com</strong> to an official company email, remove scary <strong>"Not Secure"</strong> website warnings, and keep your office Wi-Fi &amp; computers running without disturbing daytime work.</p>
+          <h1>Fast Business Websites, Official Email &amp; <span>Reliable Office IT</span></h1>
+          <p>Launch a clean, mobile-friendly <strong>business website with cloud hosting</strong> in 48 hours, upgrade from <strong>@gmail.com</strong> to an official company email, or keep your office Wi-Fi &amp; computers running smoothly.</p>
           <div class="hero-btns">
-            <a href="#" data-wa="Hi Vishnu, I visited vishnuinfo.xyz and would like help with my business IT." class="btn btn-wa wa-link">Chat on WhatsApp</a>
-            <a href="#services" class="btn btn-light">See Fixed Prices</a>
+            <a href="#" data-wa="Hi Vishnu, I visited vishnuinfo.xyz and would like to discuss my business website or IT needs." class="btn btn-wa wa-link">Chat on WhatsApp</a>
+            <a href="#services" class="btn btn-orange">View Fixed Prices</a>
           </div>
           <div class="hero-guarantees">
-            <span>✓ <strong>Zero Advance:</strong> Pay only after work is done</span>
-            <span>✓ <strong>No Work Disruption:</strong> After 6:30 PM &amp; Weekends</span>
+            <span>✓ <strong>Zero Advance:</strong> Pay only after previewing</span>
+            <span>✓ <strong>Flexible Timing:</strong> After 6:30 PM &amp; Weekends</span>
           </div>
         </div>
-
         <div class="hero-visual">
-          <img src="hero.png" alt="Sunlit small office desk with secure business email and Wi-Fi router">
+          <img src="hero.png" alt="Sunlit modern office desk with business website, official email, and Wi-Fi router">
         </div>
       </div>
     </section>
 
-    <!-- Before & After Comparison -->
     <section id="why-upgrade" class="bg-soft">
       <div class="container">
         <div class="section-head">
-          <h2>Small Upgrades That Win Customer Trust</h2>
-          <p>Clinics, CA offices, builders, and agencies in Trivandrum lose inquiries every day over simple technical issues.</p>
+          <h2>Simple Upgrades That Win Customer Trust</h2>
+          <p>Clinics, CA offices, builders, and shops in Trivandrum lose inquiries every day when customers search on Google and find no website or a free Gmail ID.</p>
         </div>
 
         <div class="compare-grid">
           <div class="compare-card">
-            <div class="compare-label">1. Sending Quotes &amp; Invoices</div>
-            <div class="before-box">✕ <strong>Before:</strong> Sending proposals from <em>office123@gmail.com</em> (often lands in Spam)</div>
-            <div class="after-box">✓ <strong>After:</strong> Sending from <em>accounts@yourcompany.com</em> on phone &amp; PC</div>
+            <div class="compare-label">1. Customers Finding You on Google</div>
+            <div class="before-box">✕ <strong>Before:</strong> No website button on Google Maps—patients or clients call competitors</div>
+            <div class="after-box">✓ <strong>After:</strong> Fast mobile website with services, Google Maps &amp; 1-tap WhatsApp</div>
           </div>
 
           <div class="compare-card">
-            <div class="compare-label">2. Customer Visiting Your Website</div>
-            <div class="before-box">✕ <strong>Before:</strong> Browser shows red <em>"Not Secure"</em> warning on your link</div>
-            <div class="after-box">✓ <strong>After:</strong> Safe <em>HTTPS Padlock</em> enabled with automatic renewal</div>
+            <div class="compare-label">2. Sending Quotes &amp; Invoices</div>
+            <div class="before-box">✕ <strong>Before:</strong> Sending proposals from <em>office123@gmail.com</em> (often lands in Spam)</div>
+            <div class="after-box">✓ <strong>After:</strong> Sending from <em>accounts@yourcompany.in</em> on phone &amp; PC</div>
           </div>
 
           <div class="compare-card">
             <div class="compare-label">3. Daily Office Wi-Fi &amp; Printers</div>
             <div class="before-box">✕ <strong>Before:</strong> Slow PCs, Wi-Fi dead zones, and shared printer dropouts</div>
-            <div class="after-box">✓ <strong>After:</strong> Fast office network &amp; priority evening/weekend care</div>
+            <div class="after-box">✓ <strong>After:</strong> Stable office network &amp; priority evening/weekend IT support</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Services & Fixed Pricing -->
     <section id="services">
       <div class="container">
         <div class="section-head">
-          <h2>Simple, Fixed-Price Packages</h2>
-          <p>No confusing hourly billing or hidden fees. You pay only after testing and confirming everything works.</p>
+          <h2>Clear, Fixed-Price Packages</h2>
+          <p>No heavy agency fees or confusing server charges. You pay only after previewing your website or verifying the setup.</p>
         </div>
 
         <div class="services-grid">
-          <!-- Service 1 -->
+          <!-- Service 1: AI-Assisted Website Design & Hosting -->
           <div class="service-card popular">
+            <div>
+              <img src="hero.png" alt="Modern business website displayed on a laptop" class="card-photo" loading="lazy">
+              <div class="card-body">
+                <div>
+                  <span class="tag-popular">Most Requested • 48-Hour Delivery</span>
+                  <h3>Business Website Design &amp; Cloud Hosting</h3>
+                  <p class="service-desc">Clean, modern website crafted with AI-assisted design tools and deployed on fast global cloud hosting.</p>
+                  <div class="price-row">
+                    <span class="price-amount">₹3,999</span>
+                    <span class="price-term">complete setup (incl. 1st year .in domain &amp; hosting)</span>
+                  </div>
+                  <ul class="checklist">
+                    <li>Mobile-friendly design tailored for clinics, firms &amp; local businesses</li>
+                    <li>1-year <strong>.in</strong> domain + fast cloud hosting &amp; HTTPS green padlock</li>
+                    <li>Direct WhatsApp inquiry button, service list &amp; Google Maps embed</li>
+                    <li>Affordable ₹999/year renewal from Year 2 (no monthly server rent)</li>
+                  </ul>
+                </div>
+                <a href="#" data-wa="Hi Vishnu, I want to build a Business Website with Cloud Hosting (₹3,999)." class="btn btn-wa wa-link">Get My Website</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service 2: Official Business Email -->
+          <div class="service-card">
             <div>
               <img src="email-setup.png" alt="Business email inbox synced across laptop and phone" class="card-photo" loading="lazy">
               <div class="card-body">
                 <div>
-                  <span class="tag-popular">Most Popular for Offices</span>
+                  <span class="tag-popular">Best for Established Offices</span>
                   <h3>Official Business Email Setup</h3>
                   <p class="service-desc">Professional email on your own domain for your whole team.</p>
                   <div class="price-row">
@@ -739,7 +365,7 @@
             </div>
           </div>
 
-          <!-- Service 2 -->
+          <!-- Service 3: SSL Fix -->
           <div class="service-card">
             <div>
               <img src="ssl-security.png" alt="Laptop browser showing HTTPS green padlock and SSL security shield" class="card-photo" loading="lazy">
@@ -763,7 +389,7 @@
             </div>
           </div>
 
-          <!-- Service 3 -->
+          <!-- Service 4: Office Wi-Fi & PC Care -->
           <div class="service-card">
             <div>
               <img src="office-wifi.png" alt="Modern office desk with Wi-Fi router, printer, and dual monitors" class="card-photo" loading="lazy">
@@ -790,21 +416,18 @@
       </div>
     </section>
 
-    <!-- Personal Trust Section -->
     <section class="bg-soft">
       <div class="container">
         <div class="trust-box">
-          <!-- Optional: Save your own portrait photo as vishnu.jpg in this folder and replace the SVG below with:
-               <img src="vishnu.jpg" alt="Vishnu Rajan" style="width:100%;height:100%;object-fit:cover;"> -->
           <div class="avatar-frame">
             <svg width="72" height="72" viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="36" cy="27" r="14" fill="#2563eb"/>
-              <path d="M14 62 C14 48 58 48 58 62" fill="#2563eb"/>
+              <circle cx="36" cy="27" r="14" fill="#f38020"/>
+              <path d="M14 62 C14 48 58 48 58 62" fill="#f38020"/>
             </svg>
           </div>
           <div>
-            <h3>Hi, I’m Vishnu Rajan — Your Local IT Support Partner in Trivandrum</h3>
-            <p>I work full-time as a Network &amp; IT Support Engineer in Thiruvananthapuram and help local clinics, CA firms, builders, and small offices after work hours (<strong>6:30 PM – 10:30 PM</strong>) and on <strong>weekends</strong>. You deal directly with me—no middlemen, no jargon, and no payment until your issue is completely solved.</p>
+            <h3>Hi, I’m Vishnu Rajan — Founder of Veyra Web &amp; IT Solutions</h3>
+            <p>I work full-time as a Network &amp; IT Support Engineer in Thiruvananthapuram. Alongside handling office networks, SSL security, and business emails, I use modern AI web tools and reliable cloud hosting to launch clean, affordable websites for local clinics, CA firms, builders, and shops—without heavy agency costs. All work is scheduled during evenings (<strong>6:30 PM – 10:30 PM</strong>) and <strong>weekends</strong>, and you pay only after testing the result.</p>
             <div class="badges-row">
               <span class="mini-badge">📍 Kazhakoottam &amp; Technopark</span>
               <span class="mini-badge">📍 Pattom, Kowdiar &amp; Ulloor</span>
@@ -816,7 +439,6 @@
       </div>
     </section>
 
-    <!-- Quick Interactive WhatsApp Message Helper -->
     <section id="contact">
       <div class="container">
         <div class="message-card">
@@ -827,6 +449,8 @@
             <div class="form-group">
               <label for="serviceSelect">What do you need help with?</label>
               <select id="serviceSelect">
+                <option value="Business Website & Cloud Hosting (₹3,999)">Business Website &amp; Cloud Hosting (₹3,999)</option>
+                <option value="Website + Official Email Combo (₹5,500)">Website + Official Email Combo (₹5,500)</option>
                 <option value="Official Business Email Setup (₹2,500)">Official Business Email Setup (₹2,500)</option>
                 <option value="Website Not Secure / SSL Fix (₹1,500)">Website "Not Secure" / SSL Fix (₹1,500)</option>
                 <option value="Monthly Office Wi-Fi & PC Care (₹2,000/mo)">Monthly Office Wi-Fi &amp; PC Care (₹2,000/mo)</option>
@@ -851,11 +475,10 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
     <div class="container footer-flex">
       <div>
-        <strong>Vishnu Rajan</strong> • IT Support &amp; Business Email Specialist • Thiruvananthapuram, Kerala
+        <strong>Veyra Web &amp; IT Solutions</strong> • Thiruvananthapuram, Kerala
       </div>
       <div class="footer-links">
         <a href="mailto:info@vishnuinfo.xyz">info@vishnuinfo.xyz</a>
@@ -865,11 +488,10 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="#" data-wa="Hi Vishnu, I visited vishnuinfo.xyz and need IT support." class="wa-float wa-link">WhatsApp Vishnu</a>
+  <a href="#" data-wa="Hi Vishnu, I visited vishnuinfo.xyz and need help with a website or IT setup." class="wa-float wa-link">WhatsApp Vishnu</a>
 
   <script>
-    // CHANGE THIS NUMBER ONCE (Keep 91 + your 10-digit WhatsApp number)
+    // REPLACE WITH 91 + YOUR 10-DIGIT WHATSAPP NUMBER
     const WHATSAPP_NUMBER = "919048294754";
 
     document.querySelectorAll(".wa-link").forEach(function (el) {
